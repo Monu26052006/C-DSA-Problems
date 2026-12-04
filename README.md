@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0835-image-overlap](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0835-image-overlap) |
 | [1202-smallest-string-with-swaps](https://github.com/Monu26052006/C-DSA-Problems/tree/master/1202-smallest-string-with-swaps) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/1096-brace-expansion-ii) |
 ## Stack
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0090-subsets-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Monu26052006/C-DSA-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Monu26052006/C-DSA-Problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Monu26052006/C-DSA-Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
