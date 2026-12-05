@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0001-two-sum) |
+| [0037-sudoku-solver](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0051-n-queens) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0037-sudoku-solver) |
 | [0835-image-overlap](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Monu26052006/C-DSA-Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Monu26052006/C-DSA-Problems/tree/master/1267-count-servers-that-communicate) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0001-two-sum) |
+| [0037-sudoku-solver](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0037-sudoku-solver) |
 | [0138-copy-list-with-random-pointer](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0160-intersection-of-two-linked-lists) |
@@ -320,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0051-n-queens) |
@@ -537,5 +541,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
