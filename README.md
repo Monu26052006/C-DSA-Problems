@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0301-remove-invalid-parentheses) |
@@ -529,4 +531,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Monu26052006/C-DSA-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
