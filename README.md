@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0060-permutation-sequence) |
+| [0319-bulb-switcher](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0836-rectangle-overlap) |
@@ -623,4 +624,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Monu26052006/C-DSA-Problems/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Monu26052006/C-DSA-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
